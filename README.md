@@ -81,7 +81,7 @@ Decisions that matter:
 
 ## How it was made
 
-I made this project with Claude, an AI assistant
+I made this project with help of Claude, an AI assistant
 
 ## Data
 
